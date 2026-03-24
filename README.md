@@ -2,7 +2,7 @@
 
 A hackathon demo project that demonstrates proactive incident detection and customer advisory for EMI payment failures.
 
-## 🎯 Problem Statement
+🎯 Problem Statement
 
 Instead of waiting for customers to complain about failed EMI payments, this system:
 
@@ -11,7 +11,7 @@ Instead of waiting for customers to complain about failed EMI payments, this sys
 3. **Proactively sends WhatsApp-style advisory messages** to affected customers
 4. **Auto-resolves tickets** when issues stabilize
 
-## 🏗️ Architecture
+🏗️ Architecture
 
 ### Backend Services (4 Microservices)
 
@@ -26,7 +26,7 @@ Instead of waiting for customers to complain about failed EMI payments, this sys
 - **Agent Dashboard** - Real-time monitoring and ticket management
 - **Landing Page** - Demo trigger and system explanation
 
-## 🚀 Quick Start
+🚀 Quick Start
 
 ### Prerequisites
 
